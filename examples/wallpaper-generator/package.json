@@ -9,10 +9,10 @@
   },
   "dependencies": {
     "@antispace/sdk": "latest",
-    "drizzle-orm": "^0.37.0",
+    "drizzle-orm": "^0.45.2",
     "hono": "^4.6.12",
     "replicate": "^1.0.1",
-    "uuid": "10.0.0"
+    "uuid": "14.0.0"
   },
   "devDependencies": {
     "@types/node": "^20.11.17",
